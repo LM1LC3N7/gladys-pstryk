@@ -14,6 +14,4 @@ Machowski), used as an example only: none of its code is copied.
 ## Pstryk API
 
 The data come from the Pstryk integration API (https://api.pstryk.pl), read
-with the customer's own API key. This integration is not affiliated with
-Pstryk. "Pstryk" is a name of its owner, used only to say which service the
-integration reads.
+with the customer's own API key. Pstryk and its logo are trademarks of Pstryk Energy Group Prosta Spółka Akcyjna. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pstryk Energy Group Prosta Spółka Akcyjna.

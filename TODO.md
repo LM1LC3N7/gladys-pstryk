@@ -38,6 +38,7 @@ authentication credentials."}` (seen on 2026-11-14 with a made-up key;
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (Logo.2lakm32qibrhw.svg, white and lime letters, dark card) from the header of https://www.pstryk.pl; no press kit; the terms https://pstryk.pl/regulaminy only say the name and graphic elements are legally protected (no ban on naming the service); owner Pstryk Energy Group Prosta Spółka Akcyjna read there (Usługodawca). Old notice sentence replaced.
 - **Version 0.1.0** set by hand (package, lock, manifest, image tag) when
   leaving the template; the Release workflow owns it from now on.
 - **`gladys_version: ">=5.3.0"`** with `countries: ["PL"]` (Louis' rule of

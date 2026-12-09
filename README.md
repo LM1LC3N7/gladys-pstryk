@@ -19,6 +19,8 @@ real Pstryk account yet.
 
 Documentation: [English](docs/en.md) · [Français](docs/fr.md).
 
+Pstryk and its logo are trademarks of Pstryk Energy Group Prosta Spółka Akcyjna. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pstryk Energy Group Prosta Spółka Akcyjna.
+
 ## Development
 
 ```bash

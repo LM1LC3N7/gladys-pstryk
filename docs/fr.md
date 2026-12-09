@@ -9,6 +9,8 @@ n'est jamais modifié sur votre compte.
 > été écrite d'après la description officielle de l'API. Merci de signaler ce
 > que vous observez (issues GitHub de LM1LC3N7/gladys-pstryk).
 
+Pstryk et son logo sont des marques de Pstryk Energy Group Prosta Spółka Akcyjna. Cette intégration est non officielle, sans lien avec Pstryk Energy Group Prosta Spółka Akcyjna ni approuvée par Pstryk Energy Group Prosta Spółka Akcyjna.
+
 ## Ce que vous obtenez
 
 - **Un appareil**, « Pstryk », proposé dans la Découverte dès que

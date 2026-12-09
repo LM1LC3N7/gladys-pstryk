@@ -9,6 +9,8 @@ your account.
 > written from the official API description. Please report what you see
 > (GitHub issues of LM1LC3N7/gladys-pstryk).
 
+Pstryk and its logo are trademarks of Pstryk Energy Group Prosta Spółka Akcyjna. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pstryk Energy Group Prosta Spółka Akcyjna.
+
 ## What you get
 
 - **One device**, "Pstryk", offered in Discovery once Pstryk has
